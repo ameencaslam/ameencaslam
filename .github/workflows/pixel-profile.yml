@@ -1,0 +1,43 @@
+name: tend the pixel garden
+
+on:
+  schedule:
+    - cron: "23 */8 * * *" # three times a day
+  workflow_dispatch: # "Run workflow" button on the Actions tab
+  push:
+    branches: [main]
+    paths: ["scripts/**", ".github/workflows/pixel-profile.yml"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: pixel-profile
+  cancel-in-progress: true
+
+jobs:
+  draw:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Draw the pixel art with fresh GitHub data
+        run: python scripts/build.py
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+      - name: Commit if anything grew
+        run: |
+          git config user.name "pixel-gardener"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets scripts/data.json
+          if git diff --cached --quiet; then
+            echo "nothing new in the garden today"
+          else
+            git commit -m "🌸 tend the garden"
+            git push
+          fi
