@@ -24,15 +24,6 @@
 <a href="https://github.com/ameencaslam/maze-3d"><img src="assets/quest-maze-3d.svg" width="48%" alt="Maze 3D: a three-dimensional maze in the browser" /></a>
 <a href="https://github.com/ameencaslam/assignment-toolbox"><img src="assets/quest-assignment-toolbox.svg" width="48%" alt="Assignment Toolbox: browser-only tools for snippets and diagram export" /></a>
 
-<sub>
-▶ <a href="https://ameencaslam-ddp-v4.streamlit.app/">deepfake web app</a> &nbsp;·&nbsp;
-▶ <a href="https://ameencaslam.github.io/type-void/">play type void</a> &nbsp;·&nbsp;
-▶ <a href="https://ameencaslam.github.io/word-by-word-tts/">try word-by-word</a> &nbsp;·&nbsp;
-▶ <a href="https://ameencaslam.github.io/maze-3d/">get lost in the maze</a> &nbsp;·&nbsp;
-▶ <a href="https://ameencaslam.github.io/assignment-toolbox/">open the toolbox</a>
-</sub>
-
-<br /><br />
 
 <img src="assets/inventory.svg" width="100%" alt="Inventory: Python, PyTorch, OpenCV, Streamlit, TypeScript, MCP and AI agents, JavaScript, HTML, CSS, Electron, Node.js and Git, drawn as RPG items" />
 
