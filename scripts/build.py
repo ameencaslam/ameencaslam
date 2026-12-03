@@ -39,8 +39,8 @@ CFG = {
     "work_weight": 0.5,  # share of the bars given to private work (0 = public repos only)
     "dialogue": [
         "Oh! A traveler. Welcome to my little corner of GitHub.",
-        "By day I build full-stack apps where AI agents automate work.",
-        "After hours: ML experiments, small web toys, soft tools.",
+        "I build things for the web, front to back, with a dash of AI,",
+        "and I like making tools that make the day a little easier.",
         "Pull up a cushion — the tea is still warm. ✿",
     ],
     # Private work: kept deliberately general.

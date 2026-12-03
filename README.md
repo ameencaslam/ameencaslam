@@ -9,7 +9,7 @@
 
 <img src="assets/header.svg" width="100%" alt="Ameen Aslam — full-stack AI engineer, maker of cozy things. A pixel-art sunset over a lake, with a sakura tree, fireflies and drifting petals." />
 
-<img src="assets/about.svg" width="100%" alt="A dialogue box: Oh! A traveler. Welcome to my little corner of GitHub. By day I build full-stack apps where AI agents automate work. After hours: ML experiments, small web toys, soft tools." />
+<img src="assets/about.svg" width="100%" alt="A dialogue box: Oh! A traveler. Welcome to my little corner of GitHub. I build things for the web, front to back, with a dash of AI, and I like making tools that make the day a little easier." />
 
 <img src="assets/status.svg" width="100%" alt="Status window with level, stars, repositories, contributions this year and language affinity" />
 
