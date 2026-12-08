@@ -2,7 +2,7 @@
  "login": "ameencaslam",
  "since": "Dec 2022",
  "followers": 1,
- "repos": 15,
+ "repos": 13,
  "stars": 19,
  "repo_stars": {
   "ameencaslam": 0,
@@ -13,41 +13,35 @@
   "Filter": 0,
   "Filter-V2": 1,
   "fluffy-screen": 0,
-  "homeflix": 0,
   "js-events-showcase": 1,
   "maze": 1,
   "maze-3d": 1,
-  "Quran": 0,
   "type-void": 0,
   "word-by-word-tts": 0
  },
  "languages": [
   [
    "Python",
-   292097
-  ],
-  [
-   "JavaScript",
-   205460
+   291549
   ],
   [
    "HTML",
    189593
   ],
   [
-   "CSS",
-   164512
+   "JavaScript",
+   187159
   ],
   [
-   "TypeScript",
-   17755
+   "CSS",
+   164325
   ],
   [
    "Shell",
    452
   ]
  ],
- "contrib_year": 349,
+ "contrib_year": 351,
  "best_day": 45,
  "current": 8,
  "longest": 9,
@@ -1767,7 +1761,7 @@
    ],
    [
     "2026-10-27",
-    2,
+    1,
     1
    ],
    [
@@ -1984,10 +1978,15 @@
    ],
    [
     "2026-12-07",
-    10,
+    13,
     4
+   ],
+   [
+    "2026-12-08",
+    0,
+    0
    ]
   ]
  ],
- "updated": "2026-12-07 08:34 UTC"
+ "updated": "2026-12-08 05:11 UTC"
 }
