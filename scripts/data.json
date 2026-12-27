@@ -3,7 +3,7 @@
  "since": "Dec 2022",
  "followers": 3,
  "repos": 33,
- "stars": 22,
+ "stars": 23,
  "repo_stars": {
   "agent-orchestrator": 0,
   "agentcall": 0,
@@ -32,7 +32,7 @@
   "proof-carrying-actions": 1,
   "python-sdk": 0,
   "qwen-code": 0,
-  "tail-price-necessity": 0,
+  "tail-price-necessity": 1,
   "type-void": 0,
   "typescript-sdk": 0,
   "view-transport-factorization": 0,
@@ -77,7 +77,7 @@
    920
   ]
  ],
- "contrib_year": 549,
+ "contrib_year": 551,
  "best_day": 45,
  "current": 3,
  "longest": 9,
@@ -2009,10 +2009,10 @@
   [
    [
     "2026-12-27",
-    4,
+    6,
     1
    ]
   ]
  ],
- "updated": "2026-12-27 05:59 UTC"
+ "updated": "2026-12-27 15:27 UTC"
 }
